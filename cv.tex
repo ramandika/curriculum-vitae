@@ -1,0 +1,303 @@
+%-------------------------
+% Resume in Latex
+% Author : Harshibar
+% Based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+% only for pdflatex
+% \input{glyphtounicode}
+
+% fontawesome
+\usepackage{fontawesome5}
+
+% fixed width
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% light-grey
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% custom underilne
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+
+% custom font: helvetica-style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault} 
+%% Only if the base font of the document is to be sans serif
+\usepackage[T1]{fontenc}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.5in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting - serif
+% \titleformat{\section}{
+%   \vspace{2pt} \scshape \raggedright\large % header section
+% }{}{0em}{}[\color{black} \titlerule \vspace{-5pt}]
+
+% TODO EBSERIES
+% sans serif sections
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large % header section
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-6pt}]
+
+% only for pdflatex
+% Ensure that generate pdf is machine readable/ATS parsable
+% \pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-3pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\footnotesize #2}\vspace{0pt}\\ % top row of resume entry
+      \textit{#3} & {\color{dark-grey} \footnotesize #4}\\ % second row of resume entry
+    \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}} \\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-6pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+% CHANGED default leftmargin  0.15 in
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Large Ramandika Pranamulia} \\ \vspace{2pt}
+    \footnotesize \faPhone* \texttt{+491794254833} \hspace{1pt} $|$
+    \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{ramandika.pranamulia@gmail.com} \hspace{1pt} $|$
+    \hspace{1pt} \faLinkedin \hspace{2pt} \texttt{ramandika-pranamulia} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{Munich, Germany} \hspace{1pt} $|$
+    \\ \vspace{-5pt}
+\end{center}
+
+%-----------PROJECTS-----------
+
+\section{PROJECTS}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Hyku Consulting}} {Sept. 2019 -- Mar. 2021}
+          \resumeItemListStart
+            \resumeItem{Mentored 15 students towards acceptance at top US boarding schools; achieved \textbf{100\% success rate}}
+            \resumeItem{Designed a \textbf{collaborative learning ecosystem} for students and parents with Trello, Miro, and Google Suite}
+          \resumeItemListEnd
+          
+        \resumeProjectHeading
+          {\textbf{Minimal Icon Pack}}{Sept. 2020 -- Nov. 2020}
+          \resumeItemListStart
+            \resumeItem{Designed and released 100+ minimal iOS and Android icons from scratch using Procreate and Figma}
+            \resumeItem{Marketed the product and design process on {\href{https://www.youtube.com/watch?v=Ju32r7QJCzk}{\myuline {YouTube}}}; accumulated over \textbf{\$250 in sales} on {\href{https://gumroad.com/l/icons-by-harshibar}{\myuline {Gumroad}}}}
+          \resumeItemListEnd
+          
+      \resumeProjectHeading
+         {\textbf{CommonIntern}}{Sept. 2019 -- May 2020}
+          \resumeItemListStart
+            \resumeItem{Built a Python script to automatically apply to jobs on Glassdoor using BeautifulSoup and Selenium}
+            \resumeItem{\textbf{500 stars on \href{https://github.com/harshibar/common-intern}{\myuline {GitHub}}}; featured on {\href{https://hackaday.com/2020/05/30/job-application-script-automates-the-boring-stuff-with-python}{\myuline {Hackaday}}}; made the front page of {\href {https://www.reddit.com/r/Python/comments/gpaegj/i_was_tired_of_opening_100s_of_tabs_for/?utm_source=share}{\myuline {r/python}}} and {\href {https://www.reddit.com/r/programming/comments/dcmbzx/i_was_tired_of_opening_100s_of_tabs_for/}{\myuline {r/programming}}}}
+          \resumeItemListEnd
+          
+    \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{EXPERIENCE}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Technische Universität München}{2023 -- 2024}
+      {Machine Learning Graduate Teaching Assistant}{Munich, Germany}
+      \resumeItemListStart
+        \resumeItem{Led weekly tutorials for 'Machine Learning IN2064' (200+ graduate students) on ML concepts and coding exercises in Python}
+        \resumeItem{Graded 500+ assignments and exams with constructive feedback}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Tradelink}{Jul. 2021 -- May 2023}
+      {Data Engineer Intern}{Munich, Germany}
+      \resumeItemListStart
+        \resumeItem{Built 15+ ETL pipelines with Python/Airflow, processing 10GB+ daily data automatically}
+        \resumeItem{Optimized queries via staging tables, reducing Metabase dashboard latency by 70\% (from 30s to 9s)}
+        \resumeItem{Managed data lifecycles for 50+ tables from production to analytics, ensuring 99.9\% uptime}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Qontak by Mekari}{Jul. 2015 -- Jan. 2021}
+      {Senior Software Engineer}{Jakarta, Indonesia}
+      \resumeItemListStart
+        \resumeItem{Early engineer (3rd hire); scaled through Mekari acquisition to 1,000+ employees, 10x user growth}
+        \resumeItem{Optimized Ruby on Rails ORM/SQL queries, reducing execution from 10s+ to under 2s (85\% improvement)}
+        \resumeItem{Led React Native iOS initiative; built sales live-tracking position and CRUD features used by 500+ sales reps daily}
+        \resumeItem{Built LinkedIn scraper (C\#) and Outlook plugin, automating 10,000+ contact syncs per month}
+        \resumeItem{Core web architecture in Ruby on Rails during rapid scaling}
+        \resumeItem{Led 5+ enterprise integrations (e.g., Telkom Indonesia) as Deployed Engineer}
+      \resumeItemListEnd
+
+    % \resumeSubheading
+    %   {Kartuku}{Jun. 2015 -- Aug. 2015}
+    %   {Research and Development Intern}{Jakarta, Indonesia}
+    %   \resumeItemListStart
+    %     \resumeItem{Java multi-threaded tool resolving sequential bytestream bottlenecks, improving throughput by 40\%}
+    %     \resumeItem{Hibernate data mapping engine for ISO8583 binary format conversion}
+    %     \resumeItem{Automated XML configuration workflow for Term Master schema mapping, reducing setup time from hour to minutes}
+    %     \resumeItem{Dual-threaded system (Query/Config) with FTP-based initialization}
+    %     \resumeItem{Custom algorithms for data serialization and card issuer identification}
+    %   \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+
+%-----------EDUCATION-----------
+\section{EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Technical University of Munich}{2021 -- 2025}
+      {Master of Science - Data Engineering and Analytics}{Munich, Germany}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework}: Computer Vision (Multiple View Geometry and Object Detection), ML for 3D Scanning Scanning and Motion Capture, Motion and Path Planning, Deep Learning in Robotics, Parallel Programming, Event Processing}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Bandung Institute of Technology}{2012 -- 2017}
+      {Bachelor of Science - Computer Science}{Bandung, Indonesia}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework}: Software Engineering, Distributed Systems, Artificial Intelligence}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------AWARDS-----------
+\section{AWARDS}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {ACM ICPC by IBM Finalist - South East Asia Regional}{Aug 2016}
+      {Jakarta, Indonesia}{}
+      \resumeItemListStart
+        \resumeItem{Ranked 21st among 150 teams from leading universities across Southeast and East Asia}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {ACM ICPC by IBM Finalist - South East Asia Regional}{Aug 2015}
+      {Jakarta, Indonesia}{}
+      \resumeItemListStart
+        \resumeItem{Ranked 46th among 150 teams from leading universities across Southeast and East Asia}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PUBLICATIONS-----------
+\section{PUBLICATIONS}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {PointCompress3D: A Point Cloud Compression Framework for Roadside LiDARs}{May 2024}
+      {arXiv}{}
+      \resumeItemListStart
+        \resumeItem{Point cloud compression: 50x (under 105 Kb) at 10 FPS for roadside LiDAR}
+        \resumeItem{PSNR d2 of 94.46 on TUMTraf dataset}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Profile Hidden Markov Model for Malware Classification - Usage of System Call Sequence}{Jan 2017}
+      {ICoDSE}{}
+      \resumeItemListStart
+        \resumeItem{Profile Hidden Markov Models for malware classification via system calls}
+        \resumeItem{90\%+ accuracy on Trojan and Worm classification}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Technical} {: C++, C, Python, SQL, ROS, Linux, Computer Vision, PyTorch, Deep Learning, Docker, CI/CD, AWS, PostgreSQL, Redis} \\
+     \textbf{Languages} {: English (Professional), German (Basic)}
+    }}
+ \end{itemize}
+
+
+%----------HOBBIES----------
+% \section{HOBBIES}
+%  \begin{itemize}[leftmargin=0in, label={}]
+%     \small{\item{
+%       Swimming, Hiking, Travelling, Football, Guitar, Piano
+%     }}
+%  \end{itemize}
+
+%-------------------------------------------
+\end{document}
